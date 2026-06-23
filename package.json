@@ -1,0 +1,15 @@
+{
+  "name": "mermaid-md2html-dev",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Development-only Mermaid CLI dependency for mermaid-md2html.",
+  "engines": {
+    "node": "^18.19 || >=20.0"
+  },
+  "scripts": {
+    "audit:production": "npm audit --omit=dev"
+  },
+  "dependencies": {
+    "@mermaid-js/mermaid-cli": "^11.15.0"
+  }
+}

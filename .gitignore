@@ -1,0 +1,22 @@
+# Diagram render caches
+.md2html-cache/
+.mermaid-md2html-cache/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+build/
+dist/
+html/
+
+# Generated output from the example
+examples/*.html
+
+# Node install (mmdc); package-lock.json is committed for reproducible builds.
+node_modules/
+
+# Editors and local helper scripts
+.idea/
+run-doc.sh
