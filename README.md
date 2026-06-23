@@ -115,6 +115,18 @@ npm run audit:production
 The test suite does not require Chromium. The GitHub Actions integration job
 also converts the bundled Mermaid example with the real `mmdc` binary.
 
+## Release
+
+Publishing to PyPI uses GitHub Actions and a repository secret.
+
+1. Create a PyPI API token for this project.
+2. Add it to GitHub as `PYPI_TOKEN` under `Settings` -> `Secrets and variables` -> `Actions`.
+3. Tag a release commit with `v*`, for example `v0.1.1`.
+4. Push the tag to GitHub.
+
+The `.github/workflows/release.yml` workflow will build the package and upload
+`dist/*` to PyPI with `twine`.
+
 ## Exit codes
 
 | Code | Meaning |
