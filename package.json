@@ -10,6 +10,6 @@
     "audit:production": "npm audit --omit=dev"
   },
   "dependencies": {
-    "@mermaid-js/mermaid-cli": "^11.15.0"
+    "@mermaid-js/mermaid-cli": "^11.16.0"
   }
 }
